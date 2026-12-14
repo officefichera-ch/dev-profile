@@ -1,7 +1,27 @@
-h1 {
-    color: blue;
-}
-p {
-    color: aliceblue;
+:root {
+    --color-heading: #1a3a5c;
+    --color-text: #333333;
+    --color-background: #ffffff;
 }
 
+body {
+    margin: 0;
+    padding: 2rem;
+    font-family: "Segoe UI", Roboto, Arial, sans-serif;
+    line-height: 1.6;
+    color: var(--color-text);
+    background-color: var(--color-background);
+}
+
+h1 {
+    margin-bottom: 1rem;
+    font-size: 2.25rem;
+    font-weight: 600;
+    color: var(--color-heading);
+}
+
+p {
+    max-width: 65ch;
+    margin-bottom: 1rem;
+    color: var(--color-text);
+}
